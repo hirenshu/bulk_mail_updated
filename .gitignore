@@ -1,0 +1,4 @@
+Backend/credentials/service_account.json
+Backend/client_secret.json
+*.json
+.env

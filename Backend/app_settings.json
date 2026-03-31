@@ -1,0 +1,6 @@
+{
+    "auto_followup_enabled": true,
+    "check_every_min": 2,
+    "reply_scan_enabled": false,
+    "reply_scan_every_hours": 2
+}

@@ -1,0 +1,18 @@
+{
+    "subject": "",
+    "body": "<p></p>",
+    "cc": "",
+    "bcc": "",
+    "minD": 10,
+    "maxD": 25,
+    "thread_opt": "same",
+    "sender_name": "",
+    "selected_sender": "hiren.linkpublishers@gmail.com",
+    "selected_senders_str": "hiren.linkpublishers@gmail.com",
+    "followup_days": 2,
+    "followup_unit": "days",
+    "followup_time": "09:00",
+    "signature_html": "<table style=\"font-family: Arial, Helvetica, sans-serif; width:520px; border-collapse:collapse;\">\r\n\r\n<tr>\r\n<td>\r\n\r\n<div style=\"font-size:20px; font-weight:700; color:#234c64;\">\r\nHiren Bhuriya\r\n</div>\r\n\r\n<div style=\"font-size:14px; color:#234c64; font-weight:600; margin-top:2px;\">\r\nSr. Outreach Executive\r\n</div>\r\n\r\n</td>\r\n</tr>\r\n\r\n<tr>\r\n<td style=\"padding-top:10px; font-size:13px; color:#444;\">\r\n\r\n<span style=\"font-weight:600;\">Email:</span>\r\n<a href=\"mailto:hiren.linkpublishers@gmail.com\"\r\nstyle=\"color:#1f6feb; text-decoration:none;font-weight:600\">\r\nhiren.linkpublishers@gmail.com\r\n</a>\r\n\r\n</td>\r\n</tr>\r\n\r\n<tr>\r\n<td style=\"padding-top:4px; font-size:13px; color:#444;\">\r\n<span style=\"font-weight:400;\">Location:</span>\r\n3405 Pennsylvania Common, Fremont, USA\r\n</td>\r\n</tr>\r\n\r\n<tr>\r\n<td style=\"padding-top:12px;\">\r\n<div style=\"border-top:1px solid #ffffff;\"></div>\r\n</td>\r\n</tr>\r\n\r\n<tr>\r\n<td style=\"padding-bottom:5px;\">\r\n\r\n<img src=\"https://linkpublishers.com/assets/latest_assets_new/images/new-logo.svg\"\r\nstyle=\"width:170px; height:auto; display:block;\">\r\n\r\n\r\n\r\n\r\n</td>\r\n</tr>\r\n\r\n\r\n<tr>\r\n<td style=\"padding-top:5px;padding-left:35px;\">\r\n\r\n<a href=\"https://linkpublishers.com/\"\r\nstyle=\"background:#385d73;\r\ncolor:white;\r\npadding:8px 15px;\r\nfont-size:12px;\r\nborder-radius:4px;\r\ntext-decoration:none;\r\nfont-weight:600;\">\r\nVisit Website\r\n</a>\r\n\r\n</td>\r\n</tr>\r\n\r\n</table>",
+    "campaign_id": "471ba8f4-b563-489d-abfb-e3ed711e70a3",
+    "ab_test_id": null
+}
